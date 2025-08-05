@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dashboard</title>
+  <style>
+    body { font-family: Arial, sans-serif; background: #f4f4f4; margin: 0; padding: 0; }
+    header { background: #4facfe; padding: 15px; color: white; display: flex; justify-content: space-between; align-items: center; }
+    header h1 { margin: 0; font-size: 20px; }
+    button { padding: 8px 15px; border: none; background: red; color: white; cursor: pointer; border-radius: 5px; }
+    button:hover { background: darkred; }
+    main { padding: 20px; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Welcome to Dashboard</h1>
+    <button onclick="logout()">Logout</button>
+  </header>
+  <main>
+    <p>You are now logged in successfully!</p>
+  </main>
+
+  <script>
+    function logout() {
+      alert("You have been logged out successfully!");
+      window.location.href = "index.html";
+    }
+  </script>
+</body>
+</html>
